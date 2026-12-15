@@ -2,7 +2,7 @@
   "name": "Arch Linux",
   "service": "qemu",
   "containerEnv": {
-    "BOOT": "arch"
+    "BOOT": "magnet:?xt=urn:btih:183b68f910ff6d73eaac7e06d65042324b09c413&dn=archlinux-2026.12.01-x86_64.iso"
   },
   "forwardPorts": [8006],
   "portsAttributes": {
