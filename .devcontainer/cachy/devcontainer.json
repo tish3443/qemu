@@ -2,7 +2,7 @@
   "name": "CachyOS",
   "service": "qemu",
   "containerEnv": {
-    "BOOT": "https://iso.cachyos.org/desktop/261123/cachyos-desktop-linux-261123.iso"
+    "BOOT": "https://build.cachyos.org/ISO/desktop/261122/cachyos-desktop-linux-261122.iso"
   },
   "forwardPorts": [8006],
   "portsAttributes": {
