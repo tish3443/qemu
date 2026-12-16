@@ -2,7 +2,7 @@
   "name": "Arch Linux",
   "service": "qemu",
   "containerEnv": {
-    "BOOT": "arch"
+    "BOOT": "https://geo.mirror.pkgbuild.com/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
   },
   "forwardPorts": [8006],
   "portsAttributes": {
